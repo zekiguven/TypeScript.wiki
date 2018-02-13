@@ -1,10 +1,8 @@
-# TypeScript ile proje geliştirme
+
+# TypeScript proje geliştirme
 TypeScript ile proje geliştirmek için NodeJS ve Visual Studio Code kurulmalıdır.
 
 ## NodeJS işlemleri
-NodeJS kurulumu yapıldıktan varsayılan kütüphanelerin yüklenmesi için:
-
-    npm install
 
 NodeJS kurulumu yapıldıktan sonra TypeScript kütüphanesi yüklenir:
 
@@ -28,4 +26,8 @@ VS Code configurasyon bilgilerinin -*tsconfig.json*- oluşturulması için:
     tsc --init
 çalıştırılır.
 
+TypeScript (*.ts) dosyalarını derlemek için aşağıdaki komut çalıştırılır:
+
+    tsc dosya.ts
+Kurulumları yaptıktan sonra VS Code üzerinde yazılan kodu derlemek için  `Ctrl+Shift+B` tuşlarına basılır.
 
