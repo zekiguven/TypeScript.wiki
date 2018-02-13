@@ -31,3 +31,13 @@ TypeScript (*.ts) dosyalarını derlemek için aşağıdaki komut çalıştırı
     tsc dosya.ts
 Kurulumları yaptıktan sonra VS Code üzerinde yazılan kodu derlemek için  `Ctrl+Shift+B` tuşlarına basılır.
 
+### Lite-Server'in kurulması
+Yazılan kodu test etmek için gerekebilecek basit bir webserverdir.
+Kurulum için:
+
+    npm install lite-server --save-dev
+
+Kurulan lite serverin çalıştırılması için : 
+
+    npm run lite-server
+   
