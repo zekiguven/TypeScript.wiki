@@ -2,6 +2,10 @@
 TypeScript ile proje geliştirmek için NodeJS ve Visual Studio Code kurulmalıdır.
 
 ## NodeJS işlemleri
+NodeJS kurulumu yapıldıktan varsayılan kütüphanelerin yüklenmesi için:
+
+    npm install
+
 NodeJS kurulumu yapıldıktan sonra TypeScript kütüphanesi yüklenir:
 
     npm -g install typescript
